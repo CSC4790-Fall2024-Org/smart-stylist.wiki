@@ -8,6 +8,6 @@ Week 1
 Week 2
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
-| 8/28/24  | Brainstorming project ideas  | OC  | 30  |
-| 8/30/24 | Brainstorming project ideas  | IC  | 20  |
-| 9/03/24  | Setting up GitHub team and writing abstract  | OC  | 60 |
+| 9/03/24  | Setting up GitHub team and writing abstract  | OC  | 30  |
+| 9/04/24 | Setting up Github and making kanban board | IC  | 50  |
+| 9/06/24  |  | IC  | 60 |
