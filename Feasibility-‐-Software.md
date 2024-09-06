@@ -1,0 +1,5 @@
+- Microsoft copilot or OpenAI API. 
+- React Native  
+- Javascript  
+- Visual Studio Code  
+- Google Firebase (backend)  
