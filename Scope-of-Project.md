@@ -6,6 +6,7 @@
 - Option for user to regenerate outfit if they don't like the initial AI generated outfit
 
 
+
 **OUT OF SCOPE:**
 - AI categorizing clothing
 - Saving outfits into the application after AI generates them
