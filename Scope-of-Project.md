@@ -10,3 +10,4 @@
 **OUT OF SCOPE:**
 - AI categorizing clothing
 - Saving outfits into the application after AI generates them
+- Creating a social aspect where users can share their outfits with friends
