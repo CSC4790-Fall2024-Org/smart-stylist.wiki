@@ -10,4 +10,4 @@ Week 2
 | ------------- | ------------- |------------- | ------------- |
 | 9/03/24  | Setting up GitHub team and writing abstract  | OC  | 30  |
 | 9/04/24 | Setting up Github and making kanban board | IC  | 50  |
-| 9/06/24  |  | IC  | 60 |
+| 9/06/24  | Creating Team rules, defining our scope, and beginning research about other competitors | IC  | 50 |
