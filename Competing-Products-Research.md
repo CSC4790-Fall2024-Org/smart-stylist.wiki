@@ -1,12 +1,15 @@
-ClosetSpace: 
+**ClosetSpace: **
 - electronic wardrobe (only available on computer and android)  
-Stylebook:  
+------
+**Stylebook:  **
 - Build and store outfits from the wardrobe you have uploaded to the app  
 - In Stylebook, you design your own outfit but in our app the AI will design it for you   
-Closet+: 
+------
+**Closet+: **
 - App has cloud storage so you could see your outfits from multiple devices  
 - AI provides insights on outfits similar to ours would  
 - Closet+ allows you to have multiple photos per item  
-Combyne:  
+-----
+**Combyne:  **
 - Allows user to make boards of clothing inspiration  
 - Larger social aspect where you create ideas and share them with other people   
