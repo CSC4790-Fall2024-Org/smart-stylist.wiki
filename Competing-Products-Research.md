@@ -12,4 +12,6 @@ Closet+:
 -----
 Combyne:  
 - Allows user to make boards of clothing inspiration  
-- Larger social aspect where you create ideas and share them with other people   
+- Larger social aspect where you create ideas and share them with other people  
+- In this application you use clothes that you do not own to create outfits, kind of like a shopping assistant
+- The user is building outfits, there is no AI aspect  
