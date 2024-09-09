@@ -1,5 +1,4 @@
-- Microsoft copilot or OpenAI API. 
-- React Native  
-- Javascript  
-- Visual Studio Code  
-- Google Firebase (backend)  
+- Microsoft copilot or OpenAI API to implement the AI aspect 
+- React Native to create the UI of the mobile application using JavaScript 
+- Visual Studio Code will be the workspace for our entire project
+- Google Firebase as the backend to store the user information   
