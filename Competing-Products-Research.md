@@ -8,7 +8,7 @@ Stylebook:
 Closet+: 
 - App has cloud storage so you could see your outfits from multiple devices  
 - AI provides insights on outfits similar to ours would  
-- Closet+ allows you to have multiple photos per item  
+- Closet+ allows you to have multiple photos per item whereas ours will only allow one photo
 -----
 Combyne:  
 - Allows user to make boards of clothing inspiration  
