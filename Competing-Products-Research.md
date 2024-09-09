@@ -6,9 +6,10 @@ Stylebook:
 - In Stylebook, you design your own outfit but in our app the AI will design it for you   
 ------
 Closet+: 
-- App has cloud storage so you could see your outfits from multiple devices  
-- AI provides insights on outfits similar to ours would  
-- Closet+ allows you to have multiple photos per item whereas ours will only allow one photo
+- Tracks when you wore outfits and breaks down the "cost per wear" 
+- Can plan and save outfits for later dates
+- Can categorize clothing items with desired tags 
+- No AI
 -----
 Combyne:  
 - Allows user to make boards of clothing inspiration  
