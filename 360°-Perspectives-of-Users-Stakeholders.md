@@ -1,3 +1,8 @@
+Interviews:  
+
+---
+
+
 The 360-degree Perspectives:   
 - Challenges: One of the first clothing applications to incorporate AI for generating outfits. 
 - Next Steps: Conduct interviews with potential users to see what demands would need to be met before launch. 
