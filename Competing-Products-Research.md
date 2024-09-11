@@ -1,9 +1,15 @@
-ClosetSpace: 
-- electronic wardrobe (only available on computer and android)  
+Pureple Outfit Planner: 
+- Add your clothes, shoes, accessories, makeup, hairstyles into your closet 
+- Users categorize closet by season, occasion, color, brand, size, price, etc.
+- Users create a "personalized lookbook" they can share with friends 
+- No AI aspect
 ------
 Stylebook: 
-- Build and store outfits from the wardrobe you have uploaded to the app  
-- In Stylebook, you design your own outfit but in our app the AI will design it for you   
+- Costs $4.99
+- User can categorize clothing by brand, color, fabric, size, etc.
+- User can build and store outfits from the wardrobe you have uploaded to the app  
+- Social and "style expert" aspect
+- No AI aspect   
 ------
 Closet+: 
 - Tracks when you wore outfits and breaks down the "cost per wear" 
