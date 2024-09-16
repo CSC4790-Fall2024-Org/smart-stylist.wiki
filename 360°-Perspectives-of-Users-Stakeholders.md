@@ -1,4 +1,4 @@
-We conducted interviews with our target audience of women in college and entering the workforce. Our app helps people pick out their everyday outfits by using AI and a virtual version of their closet. We were able to gather insight on what demands potential users have for the app. 
+We conducted interviews with our target audience of women in college and entering the workforce. Our app helps people pick out their everyday outfits by using AI and a virtual version of their closet. We were able to gather insight on what demands potential users have for the app.  
 Interviews:  
 - When asked about virtual tagging, potential users would not mind manually selecting tags if the options were given to them. They would want AI to do it but would not want to write it themselves.
 - The most frequently requested tags were color, style, season, and occasion. 
