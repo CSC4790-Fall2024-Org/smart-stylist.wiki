@@ -11,3 +11,11 @@ Week 2
 | 9/03/24  | Setting up GitHub team and writing abstract  | OC  | 30  |
 | 9/04/24 | Setting up Github and making kanban board | IC  | 50  |
 | 9/06/24  | Creating Team rules, defining our scope, and beginning research about other competitors | IC  | 50 |
+
+Week 3  
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 9/09/24  | Filling out wiki pages  | IC  | 50  |
+| 9/11/24 | More competitor research | IC  | 50  |
+| 9/13/24  | Create modelstorm | OC  | 30 |
+| 9/15/24  | Creating presentation | OC  | 60 |
