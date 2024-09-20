@@ -19,3 +19,10 @@ Week 3
 | 9/11/24 | More competitor research | IC  | 50  |
 | 9/13/24  | Create modelstorm | OC  | 30 |
 | 9/15/24  | Creating presentation | OC  | 60 |
+
+Week 4
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 9/18/24  | Started to set up my coding environment and download software  | IC  | 20  |
+| 9/19/24 | Updated wiki pages | OC  | 30  |
+| 9/20/24  | Worked on setting up my coding environment | IC  | 50 |
