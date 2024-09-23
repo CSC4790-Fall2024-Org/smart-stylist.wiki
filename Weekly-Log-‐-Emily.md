@@ -25,4 +25,4 @@ Week 4
 | ------------- | ------------- |------------- | ------------- |
 | 9/18/24  | Started to set up my coding environment and download software  | IC  | 20  |
 | 9/19/24 | Updated wiki pages | OC  | 30  |
-| 9/20/24  | Worked on setting up my coding environment | IC  | 50 |
+| 9/20/24  | Worked on setting up my coding environment | OC  | 30 |
