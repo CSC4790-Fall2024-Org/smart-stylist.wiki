@@ -26,3 +26,10 @@ Week 4
 | 9/18/24  | Started to set up my coding environment and download software  | IC  | 20  |
 | 9/19/24 | Updated wiki pages | OC  | 30  |
 | 9/20/24  | Worked on setting up my coding environment | OC  | 30 |
+
+Week 5
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 9/23/24  | Reviewing Sprint Retro  | IC  | 20  |
+| 9/25/24 | Connecting code to github | IC  | 50  |
+|   | |  | |
