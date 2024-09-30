@@ -32,4 +32,5 @@ Week 5
 | ------------- | ------------- |------------- | ------------- |
 | 9/23/24  | Reviewing Sprint Retro  | IC  | 20  |
 | 9/25/24 | Connecting code to github | IC  | 50  |
-|   | |  | |
+| 9/27/24  | Pushing code to github and setting up github desktop| IC | 50 |
+| 9/29/24  | Setting up github desktop| OC | 10 |
