@@ -33,4 +33,11 @@ Week 5
 | 9/23/24  | Reviewing Sprint Retro  | IC  | 20  |
 | 9/25/24 | Connecting code to github | IC  | 50  |
 | 9/27/24  | Pushing code to github and setting up github desktop| IC | 50 |
-| 9/29/24  | Setting up github desktop| OC | 10 |
+| 9/29/24  | Setting up Github desktop| OC | 10 |
+
+Week 6
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 9/30/24  | Pushing code to Github and working through issues pushing and pulling code  | IC  | 20  ||
+| 10/02/24  | Worked through bugs in the code| IC | 50 |
+| 10/04/24  | Started preparing slides for our release 2| IC | 50 |
