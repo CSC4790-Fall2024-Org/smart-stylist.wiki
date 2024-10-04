@@ -38,6 +38,6 @@ Week 5
 Week 6
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
-| 9/30/24  | Pushing code to Github and working through issues pushing and pulling code  | IC  | 20  ||
+| 9/30/24  | Pushing code to Github and working through issues pushing and pulling code  | IC  | 50  ||
 | 10/02/24  | Worked through bugs in the code| IC | 50 |
 | 10/04/24  | Started preparing slides for our release 2| IC | 50 |
