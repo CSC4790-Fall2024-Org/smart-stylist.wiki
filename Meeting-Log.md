@@ -1,5 +1,5 @@
-| Date | Attendance| Online/ In Person | Time Spent(Mins)|
-| ------------- | ------------- | --------------- |
+| Date | Attendance| Online/ In Person | Time Spent(Mins)|  
+| ------------- | ------------- | --------------- |  
 | 9/03/24  | Mackenzie + Emily  | Online - Facetime | 30 |  
 | 9/15/24  | Mackenzie + Emily  | Online - Facetime | 30 |  
 | 9/20/24  | Mackenzie + Emily  | Online - Facetime | 60 |  
