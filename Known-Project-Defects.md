@@ -1,0 +1,1 @@
+When we run the code in Expo, we get three console warnings related to the Firebase analytics that we are still working through.
