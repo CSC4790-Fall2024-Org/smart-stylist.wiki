@@ -27,3 +27,19 @@ Week 4
 | 9/18/24  | Researched/Practiced Firebase and downloaded any missing programs necessary for project| IC  | 50  |
 | 9/19/24 | Updated wiki pages | OC  | 30  |
 | 9/20/24  | Worked on creating a functioning, blank app| OC  | 60 |
+
+Week 5
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 9/23/24  | Planning on how to add Release 2 Demo requirements in app| IC  | 50  |
+| 9/25/24 | Researching which OpenAI to use and how to connect it to firebase| IC  | 50  |
+| 9/27/24  | Connect app to GitHub and continue creating a blank application with navigation| IC | 50 |
+| 9/29/24  | Finish the base application| OC | 30 |
+
+Week 6
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 9/30/24  | Working through GitHub issues| IC  | 50  ||
+| 10/02/24  | Connect firebase to application and continue coding| IC | 50 |
+| 10/04/24  | Create slides for Release 2 Demo and continue coding| IC | 50 |
+| 10/06/24  | Finish slides, add the "upload photo" button to app, and add stylist elements| IC | 120 |
