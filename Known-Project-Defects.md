@@ -1,1 +1,2 @@
-When we run the code in Expo, we get three console warnings related to the Firebase analytics that we are still working through.
+When we run the code in Expo, we get three console warnings related to the Firebase analytics that we are still working through.  
+After researching this warning, we have learned we may need to implement an additional file that connecting Expo with firebase-analytics
