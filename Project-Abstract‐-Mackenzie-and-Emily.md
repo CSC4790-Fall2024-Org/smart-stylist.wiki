@@ -1,4 +1,4 @@
-_Reviewed - October 7 2024_  
+_Reviewed - October 6 2024_  
 For our project, we are creating a mobile application that will make picking out outfits easier for everyone. Users will upload all of the items in their closet with marked characteristics, like specific color and item type. Using AI, the application will help the user pick out the perfect outfit based on their desired prompt. Our goal is to make it easier for a user to decide on a matching outfit for their day based on their personal desires with the help of AI. 
 
 Our application will contain a “closet” where a user can upload photos of their own clothing and the characteristics that go along with the item; this will be stored in the application’s back end. A user will then give the app the criteria for the outfit they are looking for, and then the AI will pull outfit options from their closet. 
