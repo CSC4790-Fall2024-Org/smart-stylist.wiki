@@ -39,5 +39,7 @@ Week 6
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
 | 9/30/24  | Pushing code to Github and working through issues pushing and pulling code  | IC  | 50  ||
+| 10/01/24 | Planning what needs to get done for release 2  | OC | 20  |
 | 10/02/24  | Worked through bugs in the code| IC | 50 |
 | 10/04/24  | Started preparing slides for our release 2| IC | 50 |
+| 10/06/24  | Planning what we are presenting for Release 2 Demo  | OC  | 30 |
