@@ -43,3 +43,15 @@ Week 6
 | 10/02/24  | Worked through bugs in the code| IC | 50 |
 | 10/04/24  | Started preparing slides for our release 2| IC | 50 |
 | 10/06/24  | Planning what we are presenting for Release 2 Demo  | OC  | 30 |
+
+Week 7 
+Fall Break  
+
+Week 8
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 10/21/24  | Shared what we worked on Fall Break  | IC  | 50  ||
+| 10/23/24  | Figuring out project next steps| OC | 20 |
+| 10/25/24  | Logo creation and putting logo into app  | IC  | 50 |
+
+
