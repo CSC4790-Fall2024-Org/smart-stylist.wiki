@@ -52,6 +52,12 @@ Week 8
 | ------------- | ------------- |------------- | ------------- |
 | 10/21/24  | Shared what we worked on Fall Break  | IC  | 50  ||
 | 10/23/24  | Figuring out project next steps| OC | 20 |
-| 10/25/24  | Logo creation and putting logo into app  | IC  | 50 |
+| 10/25/24  | Logo creation and putting logo into app  | IC  | 50 |  
 
+Week 9
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 10/28/24  | Fixed issues with pushing/pulling from github  | IC  | 50  ||
+| 10/30/24  | Adding packages needed for firebase on computer | OC | 20 |
+| 10/30/24  | updating files that are connected to firebase| IC | 50 |
 
