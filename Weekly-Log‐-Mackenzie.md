@@ -61,3 +61,10 @@ Week 9
 | 10/30/24  | Researching how to fix Firebase issues | OC | 40 |
 | 10/30/24  | Updating Firebase | IC | 50 |
 | 10/31/24  | More research on fixing Firebase issues | OC | 30 |
+
+Week 10
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 11/04/24  | Brainstormed ideas for project poster | IC  | 50  ||
+| 11/06/24  |    | IC | 50 |
+| 11/08/24  |   | IC | 50 |
