@@ -43,3 +43,21 @@ Week 6
 | 10/02/24  | Connect firebase to application and continue coding| IC | 50 |
 | 10/04/24  | Create slides for Release 2 Demo and continue coding| IC | 50 |
 | 10/06/24  | Finish slides, add the "upload photo" button to app, and add stylist elements| IC | 120 |
+
+Week 7 
+Fall Break  
+
+Week 8
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 10/21/24  | Reviewing Fall Break work and our upcoming goals  | IC  | 50  ||
+| 10/23/24  | Adding goals to the kanban board and assigning tasks| OC | 20 |
+| 10/25/24  | Creating the logo for our application and adding it to the home page  | IC  | 50 |  
+
+Week 9
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 10/28/24  | Worked through push/pull errors in GitHub | IC  | 50  ||
+| 10/30/24  | Researching how to fix Firebase issues | OC | 40 |
+| 10/30/24  | Updating Firebase | IC | 50 |
+| 10/31/24  | More research on fixing Firebase issues | OC | 30 |
