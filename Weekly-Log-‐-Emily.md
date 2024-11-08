@@ -61,3 +61,10 @@ Week 9
 | 10/30/24  | Adding packages needed for firebase on computer | OC | 20 |
 | 10/30/24  | updating files that are connected to firebase| IC | 50 |
 
+Week 10
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 11/05/24  | Updated wiki, updated index file and design components  | IC  | 50  ||
+| 11/08/24  | Added instructions to index file | OC | 20 |
+| 10/08/24  | More firebase configuration| IC | 50 |
+
