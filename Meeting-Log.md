@@ -11,4 +11,7 @@
 | 10/06/24  | Mackenzie + Emily  | Online - Facetime  | 30 |
 | 10/20/24  | Mackenzie + Emily  | Online - Facetime  | 60 |
 | 10/23/24  | Mackenzie + Emily  | Online - Facetime  | 20 |
+| 10/31/24  | Mackenzie + Emily  | Online - Facetime  | 30 |
+| 11/08/24  | Mackenzie + Emily  | Online - Facetime  | 30 |
+
 
