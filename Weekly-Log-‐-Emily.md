@@ -68,3 +68,10 @@ Week 10
 | 11/08/24  | Added instructions to index file | OC | 20 |
 | 10/08/24  | More firebase configuration| IC | 50 |
 
+Week 11
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 11/11/24  | Worked through issues with firebase and expo go  | IC  | 50  ||
+| 11/13/24  | Worked on issue with firebase and expo go| IC | 50 |
+| 11/15/24  |Redefined project scope and make lists of everything we need to do next| IC | 50 |
+
