@@ -74,4 +74,6 @@ Week 11
 | 11/11/24  | Worked through issues with firebase and expo go  | IC  | 50  ||
 | 11/13/24  | Worked on issue with firebase and expo go| IC | 50 |
 | 11/15/24  |Redefined project scope and make lists of everything we need to do next| IC | 50 |
+| 11/16/24  |Style enhancements | OC | 60 |
+| 11/17/24  |Release 3 Slide and Poster| OC | 120 |
 
