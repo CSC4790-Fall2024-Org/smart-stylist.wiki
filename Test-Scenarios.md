@@ -1,6 +1,16 @@
 **Test Scenarios**
 | Date | Test Description | Pass (P) / Fail (F) | 
 | ------------- | ------------- |------------- | 
-| 8/28/24  | Brainstorming project ideas  | OC  | 
-| 8/30/24 | Brainstorming project ideas  | IC  | 
-| 9/03/24  | Setting up GitHub team and writing abstract  | OC  | 
+| 10/09/24  | Have User Upload Photo  | P  | 
+| 11/11/24  | Have User Upload Photo  | P  | 
+| 11/11/24 | Check Photo Save Status to Firebase  | F  | 
+| 11/12/24  | Have User Upload Photo  | P  | 
+| 11/13/24 | Check Photo Save Status to Firebase  | F  | 
+| 11/13/24 | Check Photo Save Status to Firebase and Photo Save to App Wardrobe  | F  | 
+| 11/13/24 | Check Photo Save Status to Firebase and Photo Save to App Wardrobe  | P | 
+| 11/13/24 | User Can Upload Photo Description  | P | 
+| 11/13/24 | Photo Description Saves To Firebase | F | 
+| 11/13/24 | Photo Description Saves To Firebase Metadata| P | 
+| 11/14/24 | AI can Access Photo Description| F | 
+| 11/14/24 | AI can Access Photo Description in Metadata| F | 
+
