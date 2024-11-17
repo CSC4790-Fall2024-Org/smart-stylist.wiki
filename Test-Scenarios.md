@@ -2,6 +2,8 @@
 | Date | Test Description | Pass (P) / Fail (F) | 
 | ------------- | ------------- |------------- | 
 | 10/09/24  | Have User Upload Photo  | P  | 
+| 10/11/24  | User Photo Saves to Application  | P  | 
+| 10/11/24  | User Photo Saves to Application Once App Is Relaunched | F  | 
 | 11/11/24  | Have User Upload Photo  | P  | 
 | 11/11/24 | Check Photo Save Status to Firebase  | F  | 
 | 11/12/24  | Have User Upload Photo  | P  | 
