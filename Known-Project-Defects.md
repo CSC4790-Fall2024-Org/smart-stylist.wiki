@@ -1,2 +1,2 @@
-When we run the code in Expo, we get three console warnings related to the Firebase analytics that we are still working through.  
-After researching this warning, we have learned we may need to implement an additional file that connecting Expo with firebase-analytics
+The Outfit page does not automatically refresh like the Wardrobe page, so users must clear out of the app in order to see new outfits they have saved. 
+The AI element of our application was not connecting how we expected to Firebase. From what we tried, the OpenAI API was having a very difficult time accessing the metadata of the images, which is where the image description is stored. We upgraded our Firebase to be able to use Firestore, so saving the image descriptions there may make the AI integration possible. 
