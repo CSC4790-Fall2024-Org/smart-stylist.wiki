@@ -20,4 +20,10 @@
 | 11/13/24 | Photo Description Saves To Firebase Metadata| P | 
 | 11/14/24 | AI can Access Photo Description| F | 
 | 11/14/24 | AI can Access Photo Description in Metadata| F | 
+| 11/16/24 | Photos are displayed in Wardrobe | F | 
+| 11/16/24 | Photos are displayed in Wardrobe| P | 
+| 11/18/24 | User selected outfits saved to Firestore| F | 
+| 11/18/24 | User selected outfits saved to Firestore| P | 
+| 11/18/24 | User selected outfits are displayed| P | 
+| 11/18/24 | Outfit page refreshes| F | 
 
