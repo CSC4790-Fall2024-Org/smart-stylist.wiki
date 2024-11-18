@@ -77,3 +77,8 @@ Week 11
 | 11/16/24  |Style enhancements | OC | 60 |
 | 11/17/24  |Release 3 Slide and Poster| OC | 120 |
 
+Week 12
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 11/18/24  | Worked on Closet Enhancements and finalizing poster draft  | OC  | 60  ||
+
