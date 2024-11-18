@@ -1,6 +1,6 @@
 **Alpha Testing**
 | NAME | TIME SPENT (MIN) | PROBLEMS/SUGGESTIONS | OUR SOLUTION |
-| ------------- | ------------- |------------- | ------------- | ------------- |
+| ------------- | ------------- |------------- | ------------- |
 | Isabella Rowley  | 20  | Would be beneficial to add the ability to live refresh the outfits page.  | Look into adding this feature in our next sprint  |
 | Cameryn Chiu | 30  | Add more organization to the Outfits pages like categories for the clothing.  | Follow up with user to see what organizational features would be appreciated | 
 
