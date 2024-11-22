@@ -81,4 +81,6 @@ Week 12
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
 | 11/18/24  | Worked on Closet Enhancements and finalizing poster draft  | OC  | 60  ||
+| 11/18/24  | Watched other team release 3Presentations  | IC  | 50  ||
+| 11/18/24  | Did Release 3 Presentations  | IC  | 50  ||
 
