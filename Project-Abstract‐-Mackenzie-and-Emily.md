@@ -3,4 +3,4 @@ For our project, we developed a mobile application designed to simplify the proc
 
 Our application contains a “Wardrobe” where users can upload their clothing items along with a personal description. These details are stored in Firebase Storage and Firestore, the application’s back end, for easy access and organization.
 
-During the creation of this application, we used our own personal experiences, feedback from alpha testers, family, and peers experiences to ensure benefits for all users. 
+During the creation of this application, we used our own personal experiences, feedback from alpha testers, family, and peers experiences to ensure benefits for all users.
