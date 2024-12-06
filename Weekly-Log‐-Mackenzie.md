@@ -66,16 +66,17 @@ Week 10
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
 | 11/04/24  | Brainstormed ideas for project poster | IC  | 50  ||
-| 11/06/24  |    | IC | 50 |
-| 11/08/24  |   | IC | 50 |
+| 11/06/24  | Planned out and begun firebase development   | IC | 50 |
+| 11/08/24  | Debug photo uploading issues  | IC | 50 |
 
 Week 11
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
 | 11/11/24  | Worked through issues with firebase and expo go  | IC  | 50  ||
-| 11/13/24  | Worked on issue with firebase and expo go| IC | 50 |
+| 11/12/24  | Worked on saving images to firebase and the Wardrobe page | OC | 90 |
+| 11/13/24  | Found solutions for the issues with firebase and expo go| IC | 50 |
 | 11/15/24  |Redefined project scope and make lists of everything we need to do next| IC | 50 |
-| 11/16/24  |Style enhancements | OC | 60 |
+| 11/16/24  |Add Outfits page displaying user created outfits | OC | 90 |
 
 Week 12
 | Date | Task Description | IC / OC | Time Spent (min)|
@@ -84,3 +85,6 @@ Week 12
 | 11/18/24  | Watched other team Release 3 Presentations  | IC  | 50  ||
 | 11/20/24  | Did Release 3 Presentations  | IC  | 50  ||
 | 11/22/24  | Plan for work to be done during/post Thanksgiving break  | IC  | 50  ||
+
+Week 13
+Thanksgiving break
