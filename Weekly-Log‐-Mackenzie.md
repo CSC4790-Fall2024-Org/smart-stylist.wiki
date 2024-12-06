@@ -68,3 +68,19 @@ Week 10
 | 11/04/24  | Brainstormed ideas for project poster | IC  | 50  ||
 | 11/06/24  |    | IC | 50 |
 | 11/08/24  |   | IC | 50 |
+
+Week 11
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 11/11/24  | Worked through issues with firebase and expo go  | IC  | 50  ||
+| 11/13/24  | Worked on issue with firebase and expo go| IC | 50 |
+| 11/15/24  |Redefined project scope and make lists of everything we need to do next| IC | 50 |
+| 11/16/24  |Style enhancements | OC | 60 |
+
+Week 12
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 11/17/24  | Finalized code for Release 3 and updated wiki with required artifacts  | OC  | 120  ||
+| 11/18/24  | Watched other team Release 3 Presentations  | IC  | 50  ||
+| 11/20/24  | Did Release 3 Presentations  | IC  | 50  ||
+| 11/22/24  | Plan for work to be done during/post Thanksgiving break  | IC  | 50  ||
