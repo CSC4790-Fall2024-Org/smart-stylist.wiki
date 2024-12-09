@@ -13,6 +13,6 @@ _linking to key user stories on your kanban board, or copying the text. Then ind
 _Completed, Deferred, Removed. Also indicate if the story is part of the shallow trench._
 | User Story | Status | 
 | ------------- | ------------- |
-|  |   |
+|  [As someone who has difficulty taking the perfect desired photo the first time, I want to be able to upload photos of my clothing from my camera roll to avoid having to take the photo in the application.](https://github.com/CSC4790-Fall2024-Org/smart-stylist/issues/45)|   |
 |  |  | 
 |  |   | 
