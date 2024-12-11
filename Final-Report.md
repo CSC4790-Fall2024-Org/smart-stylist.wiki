@@ -32,15 +32,15 @@ _Completed, Deferred, Removed. Also indicate if the story is part of the shallow
 **3. Scope Adjustments**  
 A scope adjustment we made was deciding not to incorporate the AI in our app this semester. We ran into issues with Expo that pushed back our time line, and we wanted to spend more time enhancing the current user experience rather than trying to add a new AI API. We got positive results when using ChatGPT-4o with test case scenarios we ran using a prompt for the AI and items in our virtual closet. 
 
-**4. Risks**
+**4. Risks**  
 [Risk Identification ](https://github.com/CSC4790-Fall2024-Org/smart-stylist/wiki/Risk-Identifications)  
 
 
 **5. Design ** 
-5.1 Design Narrative  
-New content – Provide a one-paragraph narrative to accompany your updated design diagram.  
-5.2 Design Diagram(s). 
-Link to your updated design diagram here.  
+5.1 Design Narrative   
+The user starts by opening the application to a home page that has brief instructions on how to use the app. The homepage also contains three different tabs on the bottom that direct a user to the Photo Upload page, the Wardrobe page, and the Outfit page. The Photo Upload page contains a place to upload items of a users clothing that is stored into Firebase, the Wardrobe page contains all of the uploaded photos of clothing and allows users to build outfits that are saved in Firestore, and the Outfits page contains the user's saved outfits.    
+5.2 Design Diagram(s).   
+[Link to your updated design diagram ](https://github.com/CSC4790-Fall2024-Org/smart-stylist/wiki/Final-Design-Diagram)
 
 
 **6. Implementation**
