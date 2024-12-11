@@ -47,7 +47,7 @@ resolved the challenges in 6.2 are particularly relevant. These may be sections 
 particular commit. You may also just copy in the code section (be sure to format it using the “triple
 backtick”).  
 6.4 User Interface  
-Link to two or more screenshots for the user interface of your application.  
+[Link to the user interface of application.  ](https://github.com/CSC4790-Fall2024-Org/smart-stylist/wiki/User-Interface)
 
  
 **7. Testing**  
