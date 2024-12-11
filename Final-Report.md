@@ -40,7 +40,7 @@ The user starts by opening the application to a home page that has brief instruc
 6.1 Development Environment  
 [Link to the tech stack ](https://github.com/CSC4790-Fall2024-Org/smart-stylist/wiki/Tech-Stack)  
 6.2 Implementation Challenges    
-The Outfit page would not automatically refresh like the Wardrobe page, so in order to see new outfits they have saved they had to leave the app. We were able to fix this for the final release by XXX. The AI element we wanted to include in our initial scope of our application was not connecting to Firebase. From what we tried, the OpenAI API was having a very difficult time accessing the metadata of the images, which is where the image description is stored. We took the AI implementation out of our project for now to focus on the rest of the application.  
+The Outfit page would not automatically refresh like the Wardrobe page, so in order to see new outfits they have saved they had to leave the app. We were able to fix this for the final release by adding a touchable opacity to refetch the items from firebase . The AI element we wanted to include in our initial scope of our application was not connecting to Firebase. From what we tried, the OpenAI API was having a very difficult time accessing the metadata of the images, which is where the image description is stored. We took the AI implementation out of our project for now to focus on the rest of the application.  
 6.3 Code Samples  
 Link to two or more small code snippets for key aspects of your project. Ones that show how you
 resolved the challenges in 6.2 are particularly relevant. These may be sections of a file or a
