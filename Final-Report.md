@@ -56,7 +56,7 @@ backtick”).
 7.2 Alpha Test Results  
 [Link to the alpha test report from Release 3  ](https://github.com/CSC4790-Fall2024-Org/smart-stylist/wiki/Alpha-Testing)  
 7.3 Known Issues  
-List any known issues (bugs) for the application by linking to the issue numbers.  
+We have no known issues at this time.  
 
   
 **8. Future Plans for the Project**  
