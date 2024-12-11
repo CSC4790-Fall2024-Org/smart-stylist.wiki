@@ -3,7 +3,7 @@
 [1.2 Final Poster – Link to it in final-presentation-2024  ](https://github.com/CSC4790-Fall2024-Org/final-presentation-2024/blob/main/poster/SmartStylist%20Poster-120324-0920.jpg)  
 [1.3 Lightning Talk – Link to it in final-presentation-2024    ](https://github.com/CSC4790-Fall2024-Org/final-presentation-2024/blob/main/lightning-talk/Smart%20Stylist%20Lightning%20Talk.pptx)  
 [1.4 Project Management – Link to GitHub Project or Trello board.     ](https://github.com/orgs/CSC4790-Fall2024-Org/projects/18)  
-1.5 Final Demo Video – Link to OneDrive folder that contains your video.    
+1.5 [Final Demo Video – Link to OneDrive folder that contains video.   ](https://villanova-my.sharepoint.com/personal/koberm01_villanova_edu/_layouts/15/onedrive.aspx?e=5%3Ae50b0ff4e9344c00a334cac52c041e8b&sharingv2=true&fromShare=true&at=9&CT=1733955787773&OR=OWA%2DNT%2DMail&CID=eb0e29fe%2D34ee%2D60ae%2D09b6%2D7319785f8edb&id=%2Fpersonal%2Fkoberm01%5Fvillanova%5Fedu%2FDocuments%2F2024%20Senior%20Projects%2F14%2DSmartStylist&FolderCTID=0x012000B70BE31F53831540A470AE4DBB616FA0&view=0) 
 
 
 **2. Requirements**  
