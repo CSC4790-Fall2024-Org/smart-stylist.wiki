@@ -52,9 +52,9 @@ Link to two or more screenshots for the user interface of your application.
  
 **7. Testing**  
 7.1 Test Scenarios  
-Link to the table of test scenarios from Release 3, and update with the current status (pass/fail).  
+[Link to the table of test scenarios from Release 3](https://github.com/CSC4790-Fall2024-Org/smart-stylist/wiki/Test-Scenarios)
 7.2 Alpha Test Results  
-Link to the alpha test report from your Release 3 artifacts.  
+[Link to the alpha test report from Release 3  ](https://github.com/CSC4790-Fall2024-Org/smart-stylist/wiki/Alpha-Testing)
 7.3 Known Issues  
 List any known issues (bugs) for the application by linking to the issue numbers.  
 
