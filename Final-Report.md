@@ -29,7 +29,7 @@ A scope adjustment we made was deciding not to incorporate the AI in our app thi
 [Risk Identification ](https://github.com/CSC4790-Fall2024-Org/smart-stylist/wiki/Risk-Identifications)  
 
 
-**5. Design **  
+**5. Design**  
 5.1 Design Narrative   
 The user starts by opening the application to a home page that has brief instructions on how to use the app. The homepage also contains three different tabs on the bottom that direct a user to the Photo Upload page, the Wardrobe page, and the Outfit page. The Photo Upload page contains a place to upload items of a users clothing that is stored into Firebase, the Wardrobe page contains all of the uploaded photos of clothing and allows users to build outfits that are saved in Firestore, and the Outfits page contains the user's saved outfits.    
 5.2 Design Diagram(s).   
@@ -38,12 +38,9 @@ The user starts by opening the application to a home page that has brief instruc
 
 **6. Implementation**
 6.1 Development Environment  
-Link to the tech stack wiki entry for your project and the development tools you used. If you have
-more than one repo, be sure to identify the purpose and URL of each one  
-6.2 Implementation Challenges  
-New content – Briefly explain any obstacles you encountered during implementation and how you
-resolved them. Several teams already documented these to some degree; if so, link to the wiki
-entry or issue.  
+[Link to the tech stack ](https://github.com/CSC4790-Fall2024-Org/smart-stylist/wiki/Tech-Stack)  
+6.2 Implementation Challenges    
+The Outfit page would not automatically refresh like the Wardrobe page, so in order to see new outfits they have saved they had to leave the app. We were able to fix this for the final release by XXX. The AI element we wanted to include in our initial scope of our application was not connecting to Firebase. From what we tried, the OpenAI API was having a very difficult time accessing the metadata of the images, which is where the image description is stored. We took the AI implementation out of our project for now to focus on the rest of the application.  
 6.3 Code Samples  
 Link to two or more small code snippets for key aspects of your project. Ones that show how you
 resolved the challenges in 6.2 are particularly relevant. These may be sections of a file or a
