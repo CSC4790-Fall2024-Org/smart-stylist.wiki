@@ -11,7 +11,7 @@ Started app development at Sprint 5
 | Clothing items displayed in app from firebase | Not Implemented  | Not Implemented  | Not Implemented | Fail | Pass | Pass | Pass |Pass  | Pass| 
 | User selected outfits saved |  Not Implemented | Not Implemented  | Not Implemented | Not Implemented | Pass | Pass | Pass |Pass | Pass | 
 | Outfits saved to Firestore |Not Implemented  | Not Implemented  | Not Implemented | Not Implemented |Not Implemented | Fair | Pass | Pass | Pass | 
-| Outfits displayed by name from Firestore in Outfits page | Not Implemented  | Not Implemented  | Not Implemented | Not Implemented | Pass | | Pass | Pass | Pass| 
+| Outfits displayed by name from Firestore in Outfits page | Not Implemented  | Not Implemented  | Not Implemented | Not Implemented | Pass | Pass| Pass | Pass | Pass| 
 | Wardrobe page refresh | Not Implemented  | Not Implemented  | Not Implemented | Not Implemented | Not Implemented|Not Implemented | Not Implemented  | Fail | Pass| 
 | Outfit page refresh |Not Implemented  | Not Implemented  | Not Implemented | Not Implemented | Not Implemented|  Not Implemented |  Not Implemented | Fail | Pass| 
 | AI stylist | Not Implemented  | Not Implemented  | Not Implemented | Not Implemented |Not Implemented |Not Implemented | Not Implemented | Not Implemented | Not Implemented | 
