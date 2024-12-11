@@ -5,15 +5,15 @@ Started app development at Sprint 5
 | ------------- | ------------- |------------- | ------------- | ------------- |------------- | ------------- | ------------- | ------------- |------------- | 
 | Navigating Pages  |  Pass | Pass  | Pass |Pass  | Pass|Pass |Pass  | Pass |Pass | 
 | Uploading images in the application | Not Implemented | Pass  | Pass | Pass | Pass|Pass | Pass |Pass  |Pass | 
-| Images saving to Firebase |  Not Implemented | Fail  | Fail | Fail  | | |  |  | | 
+| Images saving to Firebase |  Not Implemented | Fail  | Fail | Fail  | Pass| Pass| Pass  | Pass | Pass| 
 | Clothing description input in app | Not Implemented  | Not Implemented  | Not Implemented | Pass | Pass| Pass| Pass | Pass | Pass| 
-| Clothing description input saving to firebase | Not Implemented| Not Implemented  | Not Implemented  | Fail | | |  |  | | 
+| Clothing description input saving to firebase | Not Implemented| Not Implemented  | Not Implemented  | Fail | Pass | Pass | Pass | Pass | Pass | 
 | Clothing items displayed in app from firebase | Not Implemented  | Not Implemented  | Not Implemented | Fail | Pass | Pass | Pass |Pass  | Pass| 
-| User selected outfits saved |  Not Implemented | Not Implemented  | Not Implemented | Not Implemented | | |  |  | | 
-| Outfits saved to Firestore |Not Implemented  | Not Implemented  | Not Implemented | Not Implemented | | |  |  | | 
-| Outfits displayed by name from Firestore in Outfits page | Not Implemented  | Not Implemented  | Not Implemented | Not Implemented | | |  |  | | 
-| Wardrobe page refresh | Not Implemented  | Not Implemented  | Not Implemented | Not Implemented | | |  |  | | 
-| Outfit page refresh |Not Implemented  | Not Implemented  | Not Implemented | Not Implemented | | |  |  | | 
+| User selected outfits saved |  Not Implemented | Not Implemented  | Not Implemented | Not Implemented | Pass | Pass | Pass |Pass | Pass | 
+| Outfits saved to Firestore |Not Implemented  | Not Implemented  | Not Implemented | Not Implemented |Not Implemented | Fair | Pass | Pass | Pass | 
+| Outfits displayed by name from Firestore in Outfits page | Not Implemented  | Not Implemented  | Not Implemented | Not Implemented | Pass | | Pass | Pass | Pass| 
+| Wardrobe page refresh | Not Implemented  | Not Implemented  | Not Implemented | Not Implemented | Not Implemented|Not Implemented | Not Implemented  | Fail | Pass| 
+| Outfit page refresh |Not Implemented  | Not Implemented  | Not Implemented | Not Implemented | Not Implemented|  Not Implemented |  Not Implemented | Fail | Pass| 
 | AI stylist | Not Implemented  | Not Implemented  | Not Implemented | Not Implemented |Not Implemented |Not Implemented | Not Implemented | Not Implemented | Not Implemented | 
 
 
