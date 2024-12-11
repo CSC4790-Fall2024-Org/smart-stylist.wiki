@@ -9,7 +9,7 @@ Started app development at Sprint 5
 | Clothing description input in app | Not Implemented  | Not Implemented  | Not Implemented | Pass | Pass| Pass| Pass | Pass | Pass| 
 | Clothing description input saving to firebase | Not Implemented| Not Implemented  | Not Implemented  | Fail | | |  |  | | 
 | Clothing items displayed in app from firebase | Not Implemented  | Not Implemented  | Not Implemented | Fail | Pass | Pass | Pass |Pass  | Pass| 
-| User selected outfits saved to Firestore |  Not Implemented | Not Implemented  | Not Implemented | Not Implemented | | |  |  | | 
+| User selected outfits saved |  Not Implemented | Not Implemented  | Not Implemented | Not Implemented | | |  |  | | 
 | Outfits saved to Firestore |Not Implemented  | Not Implemented  | Not Implemented | Not Implemented | | |  |  | | 
 | Outfits displayed by name from Firestore in Outfits page | Not Implemented  | Not Implemented  | Not Implemented | Not Implemented | | |  |  | | 
 | Wardrobe page refresh | Not Implemented  | Not Implemented  | Not Implemented | Not Implemented | | |  |  | | 
