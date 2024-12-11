@@ -1,4 +1,23 @@
-**Test Scenarios**
+**Test Scenarios**  
+
+| Test Scenario | Test Description | Pass (P) / Fail (F) | Test Scenario | Test Description | Pass (P) / Fail (F) | 
+| ------------- | ------------- |------------- | ------------- | ------------- |------------- | 
+| Navigating Pages  | Have User Upload Photo  | P  |  |  | | 
+| Uploading images in the application | Have User Upload Photo  | P  |  |  | | 
+| Images saving to Firebase | Have User Upload Photo  | P  |  |  | | 
+| Clothing description input in app | Have User Upload Photo  | P  |  |  | | 
+| Clothing description input saving to firebase | Have User Upload Photo  | P  |  |  | | 
+| Clothing items displayed in app from firebase | Have User Upload Photo  | P  |  |  | | 
+| User selected outfits saved to Firestore | Have User Upload Photo  | P  |  |  | | 
+| Outfits saved to Firestore | Have User Upload Photo  | P  |  |  | | 
+| Outfits displayed by name from Firestore in Outfits page | Have User Upload Photo  | P  |  |  | | 
+| Wardrobe page refresh | Have User Upload Photo  | P  |  |  | | 
+| Outfit page refresh | Have User Upload Photo  | P  |  |  | | 
+| AI stylist | Have User Upload Photo  | P  |  |  | | 
+
+
+
+
 | Date | Test Description | Pass (P) / Fail (F) | 
 | ------------- | ------------- |------------- | 
 | 10/09/24  | Have User Upload Photo  | P  | 
