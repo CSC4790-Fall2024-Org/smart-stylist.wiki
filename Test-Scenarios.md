@@ -1,20 +1,20 @@
 **Test Scenarios**  
-Started app development at Sprint 
+Started app development at Sprint 5
 
-| Test Scenario | Sprint | Sprint | Sprint | Sprint | Sprint | Sprint | Sprint | Sprint | Sprint | 
+| Test Scenario | Sprint 5 | Sprint 6 | Sprint 7| Sprint 8 | Sprint 9| Sprint 10| Sprint 11 | Sprint 12| Sprint 13| 
 | ------------- | ------------- |------------- | ------------- | ------------- |------------- | ------------- | ------------- | ------------- |------------- | 
-| Navigating Pages  | Have User Upload Photo  | P  |  |  | | |  |  | | 
-| Uploading images in the application | Have User Upload Photo  | P  |  |  | | |  |  | | 
-| Images saving to Firebase | Have User Upload Photo  | P  |  |  | | |  |  | | 
-| Clothing description input in app | Have User Upload Photo  | P  |  |  | | |  |  | | 
-| Clothing description input saving to firebase | Have User Upload Photo  | P  |  |  | | |  |  | | 
-| Clothing items displayed in app from firebase | Have User Upload Photo  | P  |  |  | | |  |  | | 
-| User selected outfits saved to Firestore | Have User Upload Photo  | P  |  |  | | |  |  | | 
-| Outfits saved to Firestore | Have User Upload Photo  | P  |  |  | | |  |  | | 
-| Outfits displayed by name from Firestore in Outfits page | Have User Upload Photo  | P  |  |  | | |  |  | | 
-| Wardrobe page refresh | Have User Upload Photo  | P  |  |  | | |  |  | | 
-| Outfit page refresh | Have User Upload Photo  | P  |  |  | | |  |  | | 
-| AI stylist | Have User Upload Photo  | P  |  |  | | |  |  | | 
+| Navigating Pages  |   | P  |  |  | | |  |  | | 
+| Uploading images in the application |  | P  |  |  | | |  |  | | 
+| Images saving to Firebase |   | P  |  |  | | |  |  | | 
+| Clothing description input in app |   | P  |  |  | | |  |  | | 
+| Clothing description input saving to firebase | | P  |  |  | | |  |  | | 
+| Clothing items displayed in app from firebase |   | P  |  |  | | |  |  | | 
+| User selected outfits saved to Firestore |   | P  |  |  | | |  |  | | 
+| Outfits saved to Firestore |  | P  |  |  | | |  |  | | 
+| Outfits displayed by name from Firestore in Outfits page |   | P  |  |  | | |  |  | | 
+| Wardrobe page refresh |   | P  |  |  | | |  |  | | 
+| Outfit page refresh |  | P  |  |  | | |  |  | | 
+| AI stylist |   | P  |  |  | | |  |  | | 
 
 
 
