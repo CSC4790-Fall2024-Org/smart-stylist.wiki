@@ -33,7 +33,7 @@ _Completed, Deferred, Removed. Also indicate if the story is part of the shallow
 A scope adjustment we made was deciding not to incorporate the AI in our app this semester. We ran into issues with Expo that pushed back our time line, and we wanted to spend more time enhancing the current user experience rather than trying to add a new AI API. We got positive results when using ChatGPT-4o with test case scenarios we ran using a prompt for the AI and items in our virtual closet. 
 
 **4. Risks**
-Link to the risks you enumerated on your wiki.  
+[Risk Identification ](https://github.com/CSC4790-Fall2024-Org/smart-stylist/wiki/Risk-Identifications)  
 
 
 **5. Design ** 
