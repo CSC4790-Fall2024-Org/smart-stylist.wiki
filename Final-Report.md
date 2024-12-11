@@ -26,17 +26,14 @@ _Completed, Deferred, Removed. Also indicate if the story is part of the shallow
 | [As someone who lays out my outfit the night before, I would like the AI to be able to generate my outfit the night before and still input the criteria for tomorrow](https://github.com/CSC4790-Fall2024-Org/smart-stylist/issues/32) | Deferred  |  
 
 
-**2.2 Requirements Analysis Artifact**
-New projects for this semester, link to the artifact that you submitted for Release 1 - this would be
+**2.2 Requirements Analysis Artifact**  
+[New projects for this semester, link to the artifact that you submitted for Release 1 - this would be
 one of the following: interviews with stakeholders, observation of stakeholders, wireframe (or
-storyboards for game).    
+storyboards for game).    ](https://github.com/CSC4790-Fall2024-Org/smart-stylist/wiki/Feasibility-%E2%80%90-Software)  
 
 
-**3. Scope Adjustments**
-New content – Briefly indicate how the scope of your project evolved over the semester. Cover any
-pivots that your project made. Be specific and relate your answer to the requirements. Limit to one
-paragraph max.  
-
+**3. Scope Adjustments**  
+A scope adjustment we made was deciding not to incorporate the AI in our app this semester. We ran into issues with Expo that pushed back our time line, and we wanted to spend more time enhancing the current user experience rather than trying to add a new AI API. We got positive results when using ChatGPT-4o with test case scenarios we ran using a prompt for the AI and items in our virtual closet. 
 
 **4. Risks**
 Link to the risks you enumerated on your wiki.  
