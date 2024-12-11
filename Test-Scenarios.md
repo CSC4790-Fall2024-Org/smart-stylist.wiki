@@ -3,18 +3,18 @@ Started app development at Sprint 5
 
 | Test Scenario | Sprint 5 | Sprint 6 | Sprint 7| Sprint 8 | Sprint 9| Sprint 10| Sprint 11 | Sprint 12| Sprint 13| 
 | ------------- | ------------- |------------- | ------------- | ------------- |------------- | ------------- | ------------- | ------------- |------------- | 
-| Navigating Pages  |   | P  |  |  | | |  |  | | 
-| Uploading images in the application |  | P  |  |  | | |  |  | | 
-| Images saving to Firebase |   | P  |  |  | | |  |  | | 
-| Clothing description input in app |   | P  |  |  | | |  |  | | 
-| Clothing description input saving to firebase | | P  |  |  | | |  |  | | 
-| Clothing items displayed in app from firebase |   | P  |  |  | | |  |  | | 
-| User selected outfits saved to Firestore |   | P  |  |  | | |  |  | | 
-| Outfits saved to Firestore |  | P  |  |  | | |  |  | | 
-| Outfits displayed by name from Firestore in Outfits page |   | P  |  |  | | |  |  | | 
-| Wardrobe page refresh |   | P  |  |  | | |  |  | | 
-| Outfit page refresh |  | P  |  |  | | |  |  | | 
-| AI stylist |   | P  |  |  | | |  |  | | 
+| Navigating Pages  |  Pass | P  |  |  | | |  |  | | 
+| Uploading images in the application | Not Implemented | P  |  |  | | |  |  | | 
+| Images saving to Firebase |  Not Implemented | P  |  |  | | |  |  | | 
+| Clothing description input in app | Not Implemented  | P  |  |  | | |  |  | | 
+| Clothing description input saving to firebase | Not Implemented| P  |  |  | | |  |  | | 
+| Clothing items displayed in app from firebase | Not Implemented  | P  |  |  | | |  |  | | 
+| User selected outfits saved to Firestore |  Not Implemented | P  |  |  | | |  |  | | 
+| Outfits saved to Firestore |Not Implemented  | P  |  |  | | |  |  | | 
+| Outfits displayed by name from Firestore in Outfits page | Not Implemented  | P  |  |  | | |  |  | | 
+| Wardrobe page refresh | Not Implemented  | P  |  |  | | |  |  | | 
+| Outfit page refresh |Not Implemented  | P  |  |  | | |  |  | | 
+| AI stylist | Not Implemented  | P  |  |  | | |  |  | | 
 
 
 
