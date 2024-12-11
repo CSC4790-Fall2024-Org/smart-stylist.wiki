@@ -14,10 +14,9 @@ Started app development at Sprint 5
 | Outfits displayed by name from Firestore in Outfits page | Not Implemented  | Not Implemented  | Not Implemented | Not Implemented | Pass | Pass| Pass | Pass | Pass| 
 | Wardrobe page refresh | Not Implemented  | Not Implemented  | Not Implemented | Not Implemented | Not Implemented|Not Implemented | Not Implemented  | Fail | Pass| 
 | Outfit page refresh |Not Implemented  | Not Implemented  | Not Implemented | Not Implemented | Not Implemented|  Not Implemented |  Not Implemented | Fail | Pass| 
-| AI stylist | Not Implemented  | Not Implemented  | Not Implemented | Not Implemented |Not Implemented |Not Implemented | Not Implemented | Not Implemented | Not Implemented | 
+| AI stylist | Not Implemented  | Not Implemented  | Not Implemented | Not Implemented |Not Implemented |Not Implemented | Not Implemented | Not Implemented | Not Implemented |  
 
-
-
+Tests By Dates:  
 
 | Date | Test Description | Pass (P) / Fail (F) | 
 | ------------- | ------------- |------------- | 
