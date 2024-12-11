@@ -36,7 +36,7 @@ The user starts by opening the application to a home page that has brief instruc
 [Link to updated design diagram ](https://github.com/CSC4790-Fall2024-Org/smart-stylist/wiki/Final-Design-Diagram)
 
 
-**6. Implementation**
+**6. Implementation**  
 6.1 Development Environment  
 [Link to the tech stack ](https://github.com/CSC4790-Fall2024-Org/smart-stylist/wiki/Tech-Stack)  
 6.2 Implementation Challenges    
@@ -52,9 +52,9 @@ backtick”).
  
 **7. Testing**  
 7.1 Test Scenarios  
-[Link to the table of test scenarios from Release 3](https://github.com/CSC4790-Fall2024-Org/smart-stylist/wiki/Test-Scenarios)
+[Link to the table of test scenarios from Release 3](https://github.com/CSC4790-Fall2024-Org/smart-stylist/wiki/Test-Scenarios)  
 7.2 Alpha Test Results  
-[Link to the alpha test report from Release 3  ](https://github.com/CSC4790-Fall2024-Org/smart-stylist/wiki/Alpha-Testing)
+[Link to the alpha test report from Release 3  ](https://github.com/CSC4790-Fall2024-Org/smart-stylist/wiki/Alpha-Testing)  
 7.3 Known Issues  
 List any known issues (bugs) for the application by linking to the issue numbers.  
 
