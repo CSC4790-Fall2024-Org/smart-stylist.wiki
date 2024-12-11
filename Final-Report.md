@@ -1,8 +1,8 @@
 **1. Final Artifact links**  
-[1.1 Final Abstract with Project Title and Team Member Names – Link or copy the one submitted to final-presentation-2024 ](https://github.com/CSC4790-Fall2024-Org/smart-stylist/wiki/Project-Abstract-%E2%80%90-Smart-Stylist-%E2%80%90-Mackenzie-Gallagher-and-Emily-Amirata) 
-[1.2 Final Poster – Link to it in final-presentation-2024  ](https://github.com/CSC4790-Fall2024-Org/final-presentation-2024/blob/main/poster/SmartStylist%20Poster-120324-0920.jpg)
-[1.3 Lightning Talk – Link to it in final-presentation-2024    ](https://github.com/CSC4790-Fall2024-Org/final-presentation-2024/blob/main/lightning-talk/Smart%20Stylist%20Lightning%20Talk.pptx)
-[1.4 Project Management – Link to GitHub Project or Trello board.     ](https://github.com/orgs/CSC4790-Fall2024-Org/projects/18)
+[1.1 Final Abstract with Project Title and Team Member Names – Link or copy the one submitted to final-presentation-2024 ](https://github.com/CSC4790-Fall2024-Org/smart-stylist/wiki/Project-Abstract-%E2%80%90-Smart-Stylist-%E2%80%90-Mackenzie-Gallagher-and-Emily-Amirata)  
+[1.2 Final Poster – Link to it in final-presentation-2024  ](https://github.com/CSC4790-Fall2024-Org/final-presentation-2024/blob/main/poster/SmartStylist%20Poster-120324-0920.jpg)  
+[1.3 Lightning Talk – Link to it in final-presentation-2024    ](https://github.com/CSC4790-Fall2024-Org/final-presentation-2024/blob/main/lightning-talk/Smart%20Stylist%20Lightning%20Talk.pptx)  
+[1.4 Project Management – Link to GitHub Project or Trello board.     ](https://github.com/orgs/CSC4790-Fall2024-Org/projects/18)  
 1.5 Final Demo Video – Link to OneDrive folder that contains your video.    
 
 
