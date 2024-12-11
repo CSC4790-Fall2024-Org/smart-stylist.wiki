@@ -36,11 +36,11 @@ A scope adjustment we made was deciding not to incorporate the AI in our app thi
 [Risk Identification ](https://github.com/CSC4790-Fall2024-Org/smart-stylist/wiki/Risk-Identifications)  
 
 
-**5. Design ** 
+**5. Design **  
 5.1 Design Narrative   
 The user starts by opening the application to a home page that has brief instructions on how to use the app. The homepage also contains three different tabs on the bottom that direct a user to the Photo Upload page, the Wardrobe page, and the Outfit page. The Photo Upload page contains a place to upload items of a users clothing that is stored into Firebase, the Wardrobe page contains all of the uploaded photos of clothing and allows users to build outfits that are saved in Firestore, and the Outfits page contains the user's saved outfits.    
 5.2 Design Diagram(s).   
-[Link to your updated design diagram ](https://github.com/CSC4790-Fall2024-Org/smart-stylist/wiki/Final-Design-Diagram)
+[Link to updated design diagram ](https://github.com/CSC4790-Fall2024-Org/smart-stylist/wiki/Final-Design-Diagram)
 
 
 **6. Implementation**
