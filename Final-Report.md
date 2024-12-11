@@ -59,21 +59,9 @@ Link to two or more screenshots for the user interface of your application.
 List any known issues (bugs) for the application by linking to the issue numbers.  
 
   
-**8. Future Plans for the Project**
-New content – Briefly indicate where you’d like to go next with the project. Will you continue it as a
-hobby project or possibly an independent study? Do you plan to release it to market? Would you
-permit future Senior Projects students to continue your project?  
+**8. Future Plans for the Project**  
+We want to continue to work on this project and an AI component. This would allow a user to enter a prompt with the occasion they need an outfit for, and the AI would pull items uploaded to their wardrobe for them to wear based on that description. We did research and want to use an OpenAI API to do this implementation. It will be added to the app as a new page in the app. We would release it to the market if we are able to keep up with new features.  
 
 
 **9. Project Retrospective**  
-New content – Briefly summarize your team’s answers to the retrospective questions covered
-during the last class.  
-9.1 Reflection: Looking back across all sprints this semester, what went well with your project?
-What could be improved for a future project? What “lessons learned” will you carry forward
-with you from this experience?  
-9.2 Curriculum: Which topics and courses were most useful for your senior project? Are there any
-additional topics that you’d like to see included in CSC 4700 or other courses that would
-support Senior Projects well?  
-9.3 Advice: In Fall 2025, a new cohort of seniors will begin work on their Senior Projects. What
-advice do you have for your fellow students to succeed with their senior projects?  
-Note: Direct quotes will be shared anonymously with future senior projects classes.  
+[Project Retrospective ](https://github.com/CSC4790-Fall2024-Org/smart-stylist/wiki/Project-Retrospective)
