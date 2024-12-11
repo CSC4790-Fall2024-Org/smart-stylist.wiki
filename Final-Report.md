@@ -27,9 +27,7 @@ _Completed, Deferred, Removed. Also indicate if the story is part of the shallow
 
 
 **2.2 Requirements Analysis Artifact**  
-[New projects for this semester, link to the artifact that you submitted for Release 1 - this would be
-one of the following: interviews with stakeholders, observation of stakeholders, wireframe (or
-storyboards for game).    ](https://github.com/CSC4790-Fall2024-Org/smart-stylist/wiki/Feasibility-%E2%80%90-Software)  
+[Release 1 - artifact    ](https://github.com/CSC4790-Fall2024-Org/smart-stylist/wiki/Feasibility-%E2%80%90-Software)  
 
 
 **3. Scope Adjustments**  
