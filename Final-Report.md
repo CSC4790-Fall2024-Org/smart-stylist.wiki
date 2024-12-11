@@ -25,8 +25,7 @@ _Completed, Deferred, Removed. Also indicate if the story is part of the shallow
 | [As someone who is indecisive, I want the AI to give me a short explanation of why I should wear that outfit](https://github.com/CSC4790-Fall2024-Org/smart-stylist/issues/34) |  Deferred | 
 | [As someone who lays out my outfit the night before, I would like the AI to be able to generate my outfit the night before and still input the criteria for tomorrow](https://github.com/CSC4790-Fall2024-Org/smart-stylist/issues/32) | Deferred  |  
 
-
-**2.2 Requirements Analysis Artifact**  
+2.2 Requirements Analysis Artifact  
 [Release 1 - artifact    ](https://github.com/CSC4790-Fall2024-Org/smart-stylist/wiki/Feasibility-%E2%80%90-Software)  
 
 
