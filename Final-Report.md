@@ -8,9 +8,6 @@
 
 **2. Requirements**  
 2.1 Key User Stories    
-_Create a table with two columns – User story, Status. Create a row for each user story, by either_
-_linking to key user stories on your kanban board, or copying the text. Then indicate status:_
-_Completed, Deferred, Removed. Also indicate if the story is part of the shallow trench._
 | User Story | Status | 
 | ------------- | ------------- |
 | [As someone who is indecisive, I want to pick out my own outfits ahead of time from my wardrobe and save them for upcoming weeks](https://github.com/CSC4790-Fall2024-Org/smart-stylist/issues/65)  | Met  *Shallow Trench | 
