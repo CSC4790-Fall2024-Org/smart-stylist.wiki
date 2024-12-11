@@ -5,15 +5,15 @@ Started app development at Sprint 5
 | ------------- | ------------- |------------- | ------------- | ------------- |------------- | ------------- | ------------- | ------------- |------------- | 
 | Navigating Pages  |  Pass | Pass  | Pass |Pass  | Pass|Pass |Pass  | Pass |Pass | 
 | Uploading images in the application | Not Implemented | Pass  | Pass | Pass | Pass|Pass | Pass |Pass  |Pass | 
-| Images saving to Firebase |  Not Implemented | Fail  |  |  | | |  |  | | 
-| Clothing description input in app | Not Implemented  | Not Implemented  |  |  | | |  |  | | 
-| Clothing description input saving to firebase | Not Implemented| Not Implemented  |  |  | | |  |  | | 
-| Clothing items displayed in app from firebase | Not Implemented  | Not Implemented  |  |  | | |  |  | | 
-| User selected outfits saved to Firestore |  Not Implemented | Not Implemented  |  |  | | |  |  | | 
-| Outfits saved to Firestore |Not Implemented  | Not Implemented  |  |  | | |  |  | | 
-| Outfits displayed by name from Firestore in Outfits page | Not Implemented  | Not Implemented  |  |  | | |  |  | | 
-| Wardrobe page refresh | Not Implemented  | Not Implemented  |  |  | | |  |  | | 
-| Outfit page refresh |Not Implemented  | Not Implemented  |  |  | | |  |  | | 
+| Images saving to Firebase |  Not Implemented | Fail  | Fail |  | | |  |  | | 
+| Clothing description input in app | Not Implemented  | Not Implemented  | Not Implemented |  | | |  |  | | 
+| Clothing description input saving to firebase | Not Implemented| Not Implemented  | Not Implemented  |  | | |  |  | | 
+| Clothing items displayed in app from firebase | Not Implemented  | Not Implemented  | Not Implemented |  | | |  |  | | 
+| User selected outfits saved to Firestore |  Not Implemented | Not Implemented  | Not Implemented |  | | |  |  | | 
+| Outfits saved to Firestore |Not Implemented  | Not Implemented  | Not Implemented |  | | |  |  | | 
+| Outfits displayed by name from Firestore in Outfits page | Not Implemented  | Not Implemented  | Not Implemented |  | | |  |  | | 
+| Wardrobe page refresh | Not Implemented  | Not Implemented  | Not Implemented |  | | |  |  | | 
+| Outfit page refresh |Not Implemented  | Not Implemented  | Not Implemented |  | | |  |  | | 
 | AI stylist | Not Implemented  | Not Implemented  | Not Implemented | Not Implemented |Not Implemented |Not Implemented | Not Implemented | Not Implemented | Not Implemented | 
 
 
